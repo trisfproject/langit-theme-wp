@@ -1,0 +1,495 @@
+[
+    {
+        "title": "Industrial Exhaust Fan",
+        "content": "Exhaust fan gedung dan area produksi untuk menjaga sirkulasi udara yang optimal.",
+        "excerpt": "Exhaust fan gedung dan area produksi untuk menjaga sirkulasi udara yang optimal.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "Mechanical Electrical",
+                    "slug": "electrical"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "VENTILATION \/ AIRFLOW"
+        },
+        "image_filename": "me_exhaust_fan-1.webp"
+    },
+    {
+        "title": "Industrial Lighting System",
+        "content": "Lampu industri, lampu jalan, lampu gudang, dan area produksi.",
+        "excerpt": "Lampu industri, lampu jalan, lampu gudang, dan area produksi.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "Mechanical Electrical",
+                    "slug": "electrical"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "INDUSTRIAL LIGHTING"
+        },
+        "image_filename": "me_industrial_lighting-1.webp"
+    },
+    {
+        "title": "Smart Power Monitoring",
+        "content": "Sistem pemantauan daya listrik digital untuk efisiensi energi.",
+        "excerpt": "Sistem pemantauan daya listrik digital untuk efisiensi energi.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "Mechanical Electrical",
+                    "slug": "electrical"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "RS485 Modbus \/ LCD Power Meter"
+        },
+        "image_filename": "me_monitoring-1.webp"
+    },
+    {
+        "title": "Industrial Cable Tray",
+        "content": "Jalur kabel logam terstruktur untuk instalasi kabel gedung.",
+        "excerpt": "Jalur kabel logam terstruktur untuk instalasi kabel gedung.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "Mechanical Electrical",
+                    "slug": "electrical"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "Hot-Dip Galvanized \/ Ladder Type"
+        },
+        "image_filename": "me_cable_tray-1.webp"
+    },
+    {
+        "title": "ATS AMF Panel",
+        "content": "Panel otomatis pemindah daya listrik dari PLN ke genset.",
+        "excerpt": "Panel otomatis pemindah daya listrik dari PLN ke genset.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "Mechanical Electrical",
+                    "slug": "electrical"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "Automatic Transfer Switch \/ 100kVA"
+        },
+        "image_filename": "me_ats_amf-1.webp"
+    },
+    {
+        "title": "Electrical Distribution Panel",
+        "content": "Panel pembagi daya listrik utama untuk instalasi gedung.",
+        "excerpt": "Panel pembagi daya listrik utama untuk instalasi gedung.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "Mechanical Electrical",
+                    "slug": "electrical"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "3-Phase \/ 400V \/ IP54 Enclosure"
+        },
+        "image_filename": "me_panel-1.webp"
+    },
+    {
+        "title": "Digital Clock System",
+        "content": "Jam digital industri dan sistem penunjuk waktu untuk kantor, pabrik, dan fasilitas publik.",
+        "excerpt": "Jam digital industri dan sistem penunjuk waktu untuk kantor, pabrik, dan fasilitas publik.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "LED &amp; Digital Display",
+                    "slug": "led-display"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "TIME MANAGEMENT \/ DIGITAL"
+        },
+        "image_filename": "led_digital_clock-1.webp"
+    },
+    {
+        "title": "LED Videotron",
+        "content": "Layar LED indoor maupun outdoor untuk kebutuhan informasi dan promosi visual.",
+        "excerpt": "Layar LED indoor maupun outdoor untuk kebutuhan informasi dan promosi visual.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "LED &amp; Digital Display",
+                    "slug": "led-display"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "FULL COLOR \/ DISPLAY WALL"
+        },
+        "image_filename": "led_videotron-1.webp"
+    },
+    {
+        "title": "Running Text LED",
+        "content": "Display LED untuk informasi operasional, produksi, dan area publik.",
+        "excerpt": "Display LED untuk informasi operasional, produksi, dan area publik.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "LED &amp; Digital Display",
+                    "slug": "led-display"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "LED SIGNAGE \/ INFORMATION"
+        },
+        "image_filename": "led_running_text-1.webp"
+    },
+    {
+        "title": "Car Call System",
+        "content": "Sistem pemanggil kendaraan atau sopir untuk area lobby, warehouse, dan loading dock.",
+        "excerpt": "Sistem pemanggil kendaraan atau sopir untuk area lobby, warehouse, dan loading dock.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "Audio &amp; Public Address",
+                    "slug": "audio"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "VEHICLE CALLING \/ LOBBY"
+        },
+        "image_filename": "audio_car_call-1.webp"
+    },
+    {
+        "title": "Automatic Bell System",
+        "content": "Sistem bel otomatis untuk kantor, pabrik, sekolah, dan fasilitas operasional.",
+        "excerpt": "Sistem bel otomatis untuk kantor, pabrik, sekolah, dan fasilitas operasional.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "Audio &amp; Public Address",
+                    "slug": "audio"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "AUTOMATED SCHEDULE \/ ALERT"
+        },
+        "image_filename": "audio_auto_bell-1.webp"
+    },
+    {
+        "title": "Voice Evacuation System",
+        "content": "Sistem audio evakuasi darurat yang terintegrasi dengan fire alarm untuk memberikan instruksi otomatis saat kondisi emergency.",
+        "excerpt": "Sistem audio evakuasi darurat yang terintegrasi dengan fire alarm untuk memberikan instruksi otomatis saat kondisi emergency.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "Audio &amp; Public Address",
+                    "slug": "audio"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "EMERGENCY AUDIO \/ EVACUATION"
+        },
+        "image_filename": "audio_voice_evac-1.webp"
+    },
+    {
+        "title": "Wall Mount Speaker",
+        "content": "Speaker dinding untuk kebutuhan distribusi suara koridor gedung.",
+        "excerpt": "Speaker dinding untuk kebutuhan distribusi suara koridor gedung.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "Audio &amp; Public Address",
+                    "slug": "audio"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "15W \/ 2-Way System \/ Bracket Included"
+        },
+        "image_filename": "audio_wall-1.webp"
+    },
+    {
+        "title": "Mixer Amplifier",
+        "content": "Penguat daya audio dengan kontrol pencampuran input suara.",
+        "excerpt": "Penguat daya audio dengan kontrol pencampuran input suara.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "Audio &amp; Public Address",
+                    "slug": "audio"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "240W \/ 100V \/ 5 Zone Selectors"
+        },
+        "image_filename": "audio_mixer-1.webp"
+    },
+    {
+        "title": "Paging Microphone",
+        "content": "Mikrofon panggilan dengan tombol pemilih zona suara gedung.",
+        "excerpt": "Mikrofon panggilan dengan tombol pemilih zona suara gedung.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "Audio &amp; Public Address",
+                    "slug": "audio"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "Gooseneck \/ Zone Selector \/ Chime"
+        },
+        "image_filename": "audio_mic-1.webp"
+    },
+    {
+        "title": "TOA Ceiling Speaker",
+        "content": "Speaker plafon untuk pengumuman dan musik latar ruangan.",
+        "excerpt": "Speaker plafon untuk pengumuman dan musik latar ruangan.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "Audio &amp; Public Address",
+                    "slug": "audio"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "6W \/ 100V Line \/ 6-inch"
+        },
+        "image_filename": "audio_ceiling-1.webp"
+    },
+    {
+        "title": "Manual Call Point",
+        "content": "Tombol darurat manual untuk mengaktifkan sirine kebakaran.",
+        "excerpt": "Tombol darurat manual untuk mengaktifkan sirine kebakaran.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "Fire Alarm System",
+                    "slug": "fire-alarm"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "Break Glass \/ Resettable"
+        },
+        "image_filename": "fire_mcp-1.webp"
+    },
+    {
+        "title": "Heat Detector",
+        "content": "Detektor kenaikan suhu panas untuk area dapur dan mekanikal.",
+        "excerpt": "Detektor kenaikan suhu panas untuk area dapur dan mekanikal.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "Fire Alarm System",
+                    "slug": "fire-alarm"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "Rate-of-Rise \/ Addressable"
+        },
+        "image_filename": "fire_heat-1.webp"
+    },
+    {
+        "title": "Addressable Fire Alarm Panel",
+        "content": "Panel kontrol utama untuk memantau status seluruh detektor gedung.",
+        "excerpt": "Panel kontrol utama untuk memantau status seluruh detektor gedung.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "Fire Alarm System",
+                    "slug": "fire-alarm"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "2-Loop \/ 500 Devices \/ LCD Display"
+        },
+        "image_filename": "fire_panel-1.webp"
+    },
+    {
+        "title": "Smoke Detector",
+        "content": "Detektor asap untuk peringatan awal potensi kebakaran ruangan.",
+        "excerpt": "Detektor asap untuk peringatan awal potensi kebakaran ruangan.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "Fire Alarm System",
+                    "slug": "fire-alarm"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "Photoelectric \/ Addressable \/ UL Listed"
+        },
+        "image_filename": "fire_smoke-1.webp"
+    },
+    {
+        "title": "Fiber Optic Distribution Panel",
+        "content": "Panel terminal serat optik untuk backbone jaringan gedung.",
+        "excerpt": "Panel terminal serat optik untuk backbone jaringan gedung.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "Networking Infrastructure",
+                    "slug": "networking"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "24-Port LC Duplex \/ 1U Rackmount"
+        },
+        "image_filename": "net_fodp-1.webp"
+    },
+    {
+        "title": "Managed PoE Switch",
+        "content": "Switch PoE terkelola untuk distribusi daya dan data kamera.",
+        "excerpt": "Switch PoE terkelola untuk distribusi daya dan data kamera.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "Networking Infrastructure",
+                    "slug": "networking"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "24-Port \/ Gigabit \/ 370W PoE"
+        },
+        "image_filename": "net_poe_switch-1.webp"
+    },
+    {
+        "title": "UniFi Access Point",
+        "content": "Perangkat pemancar Wi-Fi untuk konektivitas nirkabel gedung perkantoran.",
+        "excerpt": "Perangkat pemancar Wi-Fi untuk konektivitas nirkabel gedung perkantoran.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "Networking Infrastructure",
+                    "slug": "networking"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "Wi-Fi 6 \/ Dual-Band \/ 300+ Clients"
+        },
+        "image_filename": "net_ap-1.webp"
+    },
+    {
+        "title": "MikroTik Core Router",
+        "content": "Router utama untuk manajemen bandwidth dan perutean jaringan kantor.",
+        "excerpt": "Router utama untuk manajemen bandwidth dan perutean jaringan kantor.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "Networking Infrastructure",
+                    "slug": "networking"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "10x Gigabit Ports \/ SFP+"
+        },
+        "image_filename": "net_router-1.webp"
+    },
+    {
+        "title": "AI Smart CCTV",
+        "content": "Kamera cerdas dengan fitur deteksi objek dan analisis video.",
+        "excerpt": "Kamera cerdas dengan fitur deteksi objek dan analisis video.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "CCTV &amp; Security System",
+                    "slug": "cctv"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "AI Human\/Vehicle Detection"
+        },
+        "image_filename": "cctv_ai-1.webp"
+    },
+    {
+        "title": "Outdoor Bullet Camera",
+        "content": "Kamera pengawas tahan cuaca untuk area luar ruangan.",
+        "excerpt": "Kamera pengawas tahan cuaca untuk area luar ruangan.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "CCTV &amp; Security System",
+                    "slug": "cctv"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "4MP \/ IR 30m \/ Weatherproof"
+        },
+        "image_filename": "cctv_bullet-1.webp"
+    },
+    {
+        "title": "Indoor Dome Camera",
+        "content": "Kamera pengawas kubah untuk instalasi plafon ruangan kantor.",
+        "excerpt": "Kamera pengawas kubah untuk instalasi plafon ruangan kantor.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "CCTV &amp; Security System",
+                    "slug": "cctv"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "2MP \/ Wide Angle \/ PoE"
+        },
+        "image_filename": "cctv_dome-1.webp"
+    },
+    {
+        "title": "PTZ Surveillance Camera",
+        "content": "Kamera pemantauan dengan kendali putar dan zoom area luas.",
+        "excerpt": "Kamera pemantauan dengan kendali putar dan zoom area luas.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "CCTV &amp; Security System",
+                    "slug": "cctv"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "25x Zoom \/ 1080p \/ IR 150m"
+        },
+        "image_filename": "cctv_ptz-1.webp"
+    },
+    {
+        "title": "Hikvision ColorVu Camera",
+        "content": "Kamera pengawas warna 24 jam untuk kondisi cahaya rendah.",
+        "excerpt": "Kamera pengawas warna 24 jam untuk kondisi cahaya rendah.",
+        "taxonomies": {
+            "product_category": [
+                {
+                    "name": "CCTV &amp; Security System",
+                    "slug": "cctv"
+                }
+            ]
+        },
+        "meta": {
+            "langit_product_spec": "4MP \/ Full-Color \/ IP67"
+        },
+        "image_filename": "cctv_colorvu-1.webp"
+    }
+]

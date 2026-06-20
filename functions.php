@@ -38,3 +38,4 @@ require_once LANGIT_DIR . '/inc/faq.php';
 require_once LANGIT_DIR . '/inc/downloads.php';
 require_once LANGIT_DIR . '/inc/certifications.php';
 require_once LANGIT_DIR . '/inc/products.php';
+require_once LANGIT_DIR . '/inc/self-contained.php';

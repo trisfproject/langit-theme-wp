@@ -70,14 +70,16 @@ get_header();
 				</div>
 			</header>
 
-			<div class="container single-service-grid<?php echo has_post_thumbnail() ? ' has-image' : ''; ?>">
-				<?php if ( has_post_thumbnail() ) : ?>
-					<div class="single-service-grid__image">
-						<figure class="single-featured-image">
+			<div class="container single-service-grid has-image">
+				<div class="single-service-grid__image">
+					<figure class="single-featured-image">
+						<?php if ( has_post_thumbnail() ) : ?>
 							<?php the_post_thumbnail( 'langit-social', array_merge( langit_featured_image_attrs( true ), array( 'itemprop' => 'image' ) ) ); ?>
-						</figure>
-					</div>
-				<?php endif; ?>
+						<?php else : ?>
+							<img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/products/default-product.webp' ); ?>" alt="<?php the_title_attribute(); ?>" itemprop="image" class="attachment-langit-social size-langit-social">
+						<?php endif; ?>
+					</figure>
+				</div>
 
 				<div class="single-service-grid__content stack" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
 					<?php if ( ! empty( $langit_product_spec ) ) : ?>
@@ -124,7 +126,7 @@ get_header();
 											<?php if ( has_post_thumbnail() ) : ?>
 												<?php the_post_thumbnail( 'medium' ); ?>
 											<?php else : ?>
-												<img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/langit-blog-placeholder.svg' ); ?>" alt="<?php the_title_attribute(); ?>">
+												<img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/products/default-product.webp' ); ?>" alt="<?php the_title_attribute(); ?>">
 											<?php endif; ?>
 										</a>
 									</div>

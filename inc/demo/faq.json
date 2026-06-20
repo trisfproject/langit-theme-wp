@@ -1,0 +1,30 @@
+[
+	{
+		"title": "Bagaimana cara melakukan konsultasi awal proyek?",
+		"content": "Anda dapat menghubungi tim kami melalui WhatsApp atau formulir Hubungi Kami untuk menjadwalkan konsultasi teknis awal mengenai kebutuhan sistem teknologi gedung Anda.",
+		"excerpt": "Anda dapat menghubungi tim kami melalui WhatsApp atau formulir Hubungi Kami untuk menjadwalkan konsultasi teknis awal.",
+		"taxonomies": {
+			"faq_category": [
+				{
+					"name": "Consultation",
+					"slug": "consultation"
+				}
+			]
+		},
+		"meta": {}
+	},
+	{
+		"title": "Apakah PT Global Teknindo menyediakan layanan purna jual (maintenance)?",
+		"content": "Ya, kami menyediakan kontrak pemeliharaan tahunan (Annual Service Contract) maupun kunjungan insidental baik untuk perbaikan (Corrective) maupun pencegahan (Preventive) sistem.",
+		"excerpt": "Ya, kami menyediakan kontrak pemeliharaan tahunan (Annual Service Contract) maupun kunjungan insidental.",
+		"taxonomies": {
+			"faq_category": [
+				{
+					"name": "Maintenance",
+					"slug": "maintenance"
+				}
+			]
+		},
+		"meta": {}
+	}
+]

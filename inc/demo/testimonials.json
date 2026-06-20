@@ -1,0 +1,38 @@
+[
+	{
+		"title": "Ahmad Subarjo",
+		"content": "Layanan instalasi CCTV dan Jaringan dari PT Global Teknindo sangat profesional. Pekerjaan rapi dan dokumentasinya lengkap.",
+		"excerpt": "Layanan instalasi CCTV dan Jaringan dari PT Global Teknindo sangat profesional.",
+		"taxonomies": {
+			"testimonial_industry": [
+				{
+					"name": "Commercial Building",
+					"slug": "commercial-building"
+				}
+			]
+		},
+		"meta": {
+			"langit_testimonial_company": "PT Maju Bersama",
+			"langit_testimonial_position": "IT Manager",
+			"langit_testimonial_rating": "5"
+		}
+	},
+	{
+		"title": "Budi Santoso",
+		"content": "Sistem Fire Alarm terintegrasi terpasang dengan baik di pabrik kami. Dukungan teknis sangat responsif saat testing.",
+		"excerpt": "Sistem Fire Alarm terintegrasi terpasang dengan baik di pabrik kami.",
+		"taxonomies": {
+			"testimonial_industry": [
+				{
+					"name": "Manufacturing",
+					"slug": "manufacturing"
+				}
+			]
+		},
+		"meta": {
+			"langit_testimonial_company": "PT Sukses Makmur",
+			"langit_testimonial_position": "Facility Engineer",
+			"langit_testimonial_rating": "5"
+		}
+	}
+]
