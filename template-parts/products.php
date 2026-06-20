@@ -213,6 +213,61 @@ $product_categories = array(
 		),
 	),
 );
+
+// Check for dynamic products from custom post type
+$dynamic_terms = get_terms( array(
+	'taxonomy'   => 'product_category',
+	'hide_empty' => true,
+) );
+
+$has_dynamic_products = false;
+if ( ! is_wp_error( $dynamic_terms ) && ! empty( $dynamic_terms ) ) {
+	$temp_categories = array();
+	foreach ( $dynamic_terms as $term ) {
+		$product_posts = get_posts( array(
+			'post_type'      => 'product',
+			'post_status'    => 'publish',
+			'posts_per_page' => -1,
+			'tax_query'      => array(
+				array(
+					'taxonomy' => 'product_category',
+					'field'    => 'term_id',
+					'terms'    => $term->term_id,
+				),
+			),
+			'orderby'        => array(
+				'menu_order' => 'ASC',
+				'date'       => 'DESC',
+			),
+		) );
+
+		if ( ! empty( $product_posts ) ) {
+			$products = array();
+			foreach ( $product_posts as $p_post ) {
+				$image_id = get_post_thumbnail_id( $p_post->ID );
+				$image_url = $image_id ? wp_get_attachment_image_url( $image_id, 'large' ) : '';
+				
+				$products[] = array(
+					'id'          => $p_post->ID,
+					'name'        => get_the_title( $p_post->ID ),
+					'description' => get_the_excerpt( $p_post->ID ),
+					'spec'        => get_post_meta( $p_post->ID, 'langit_product_spec', true ),
+					'image'       => $image_url,
+				);
+			}
+
+			$temp_categories[ $term->slug ] = array(
+				'title'    => $term->name,
+				'products' => $products,
+			);
+			$has_dynamic_products = true;
+		}
+	}
+
+	if ( $has_dynamic_products ) {
+		$product_categories = $temp_categories;
+	}
+}
 ?>
 <?php
 langit_page_hero(
@@ -254,16 +309,33 @@ foreach ( $product_categories as $langit_key => $langit_cat ) :
 			?>
 
 			<div class="products-grid">
-				<?php foreach ( $langit_cat['products'] as $langit_prod ) : ?>
+				<?php foreach ( $langit_cat['products'] as $langit_prod ) :
+					$product_image_url = $langit_prod['image'];
+					if ( ! empty( $product_image_url ) && ! filter_var( $product_image_url, FILTER_VALIDATE_URL ) ) {
+						$product_image_url = get_template_directory_uri() . '/assets/images/products/' . $product_image_url;
+					}
+					?>
 					<article class="card post-card product-card">
 						<div class="product-card__media">
-							<img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/products/' . $langit_prod['image'] ); ?>" alt="<?php echo esc_attr( $langit_prod['name'] ); ?>" loading="lazy" decoding="async">
+							<?php if ( ! empty( $langit_prod['id'] ) ) : ?>
+								<a href="<?php echo esc_url( get_permalink( $langit_prod['id'] ) ); ?>">
+									<img src="<?php echo esc_url( $product_image_url ); ?>" alt="<?php echo esc_attr( $langit_prod['name'] ); ?>" loading="lazy" decoding="async">
+								</a>
+							<?php else : ?>
+								<img src="<?php echo esc_url( $product_image_url ); ?>" alt="<?php echo esc_attr( $langit_prod['name'] ); ?>" loading="lazy" decoding="async">
+							<?php endif; ?>
 						</div>
 						<header class="product-card__header">
 							<?php if ( ! empty( $langit_prod['spec'] ) ) : ?>
 								<div class="product-card__badge"><?php echo esc_html( $langit_prod['spec'] ); ?></div>
 							<?php endif; ?>
-							<h3 class="product-card__title"><?php echo esc_html( $langit_prod['name'] ); ?></h3>
+							<h3 class="product-card__title">
+								<?php if ( ! empty( $langit_prod['id'] ) ) : ?>
+									<a href="<?php echo esc_url( get_permalink( $langit_prod['id'] ) ); ?>"><?php echo esc_html( $langit_prod['name'] ); ?></a>
+								<?php else : ?>
+									<?php echo esc_html( $langit_prod['name'] ); ?>
+								<?php endif; ?>
+							</h3>
 						</header>
 						<div class="entry-summary product-card__summary">
 							<p><?php echo esc_html( $langit_prod['description'] ); ?></p>
