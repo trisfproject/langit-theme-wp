@@ -37,7 +37,7 @@ function langit_customizer_defaults() {
 		'show_services_section'       => '1',
 		'show_partners_section'       => '1',
 		'show_industry_section'       => '1',
-		'show_projects_section'       => '1',
+		'show_projects_section'       => '0',
 		'show_trust_section'          => '1',
 		'show_team_section'           => '1',
 		'show_testimonials_section'   => '1',

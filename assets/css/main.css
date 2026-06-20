@@ -1345,7 +1345,7 @@ input[type="submit"]:focus {
 	align-self: flex-start;
 	align-items: center;
 	gap: 0.55rem;
-	padding: 0.5rem 1.1rem 0.5rem 0.75rem;
+	padding: 0.44rem 1.1rem 0.56rem 0.75rem; /* asymmetric: compensates optical shift of uppercase text */
 	border: 1px solid rgba(88, 175, 255, 0.3);
 	border-radius: 999px;
 	background: rgba(255, 255, 255, 0.88);
